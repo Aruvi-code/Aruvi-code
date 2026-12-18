@@ -1,0 +1,45 @@
+name: Sync Profile Telemetry
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/update_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Update telemetry SVGs and repository index
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python .github/scripts/update_profile.py
+
+      - name: Commit updated assets and README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/telemetry-dark.svg assets/telemetry-light.svg
+          if git diff --cached --quiet; then
+            echo "No profile telemetry changes to commit."
+          else
+            git commit -m "chore(profile): sync live telemetry and repository index"
+            git push
+          fi
