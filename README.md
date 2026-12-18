@@ -7,7 +7,7 @@
 
   <br /><br />
 
-  <a href="https://www.linkedin.com/in/anbaruvi-b">
+  <a href="https://www.linkedin.com/in/anbaruvi-b-356a37385">
     <img src="https://img.shields.io/badge/LinkedIn-Anbaruvi%20B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:anbaruvibalachandar@gmail.com">
@@ -24,91 +24,96 @@
 
 <br />
 
-## Engineering Profile
+## Executive Profile
 
-AI & Data Science Engineer specializing in **real-time Computer Vision**, **multi-modal sensor fusion**, and **biometric security systems**. I focus on taking deep learning models out of notebooks and into low-latency, privacy-preserving production APIs.
-
-- **Applied AI & Computer Vision:** Designing multi-frame RGB liveness verification, 512D periocular/facial feature pipelines, and real-time `YOLOv8` + `YAMNet` threat-fusion architectures.
-- **Security-First Engineering:** In-RAM frame processing with zero raw biometric persistence, `AES-256` authenticated embedding storage, and ACID-safe transactional ledgers.
-- **Production Backends:** Building async inference services with `FastAPI`, `Flask`, `Docker`, `MySQL`, and `SQLite`, backed by automated `Pytest` suites.
-- **Education:** B.Tech / B.E. in Artificial Intelligence & Data Science — *Arasu Engineering College, Kumbakonam*.
-
----
-
-## Flagship Systems
+I am an **AI & Data Science Engineer** at **Arasu Engineering College, Kumbakonam**, focused on taking computer vision and multi-modal deep learning systems out of notebooks and into **low-latency, security-hardened production backends**.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/Aruvi-code/ipay">iPAY — Biometric Payment Engine</a>
-      </h3>
-      <p>
-        <strong>Contactless dual-signal RGB biometric checkout</strong> engineered for phone-free, sub-3-second authorization without specialized depth hardware.
-      </p>
-      <ul>
-        <li><strong>Anti-Spoof Liveness Gate:</strong> Multi-frame blink &amp; micro-motion verification to block printed-photo and screen-replay attacks.</li>
-        <li><strong>Privacy-by-Design Vault:</strong> Raw frames stay strictly in RAM; 512D facial + periocular embeddings are encrypted before SQLite persistence.</li>
-        <li><strong>Intent-Locked Ledger:</strong> Explicit merchant amount confirmation backed by ACID-safe wallet settlements and automated <code>Pytest</code> coverage.</li>
-      </ul>
-      <p>
-        <code>Python 3.11+</code> <code>FastAPI</code> <code>OpenCV</code> <code>NumPy</code> <code>Cryptography</code> <code>WebRTC</code> <code>SQLite</code>
-      </p>
+    <td width="33%" valign="top">
+      <strong>Applied Computer Vision</strong><br />
+      <sub>Multi-frame RGB liveness verification, 512D facial + periocular feature extraction, and real-time YOLOv8 tracking.</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>
-        <a href="https://github.com/Aruvi-code/SurveilX">SurveilX — Multi-Modal Threat AI</a>
-      </h3>
-      <p>
-        <strong>Tactical security command center</strong> fusing real-time computer vision with acoustic anomaly classification to eliminate single-sensor false positives.
-      </p>
-      <ul>
-        <li><strong>Vision Engine (YOLOv8):</strong> Real-time object tracking, loitering behavioral analytics, and camera-tamper/blackout detection.</li>
-        <li><strong>Audio Engine (YAMNet):</strong> Continuous environmental acoustic inference across 521+ sound classes via TensorFlow Hub &amp; <code>Librosa</code>.</li>
-        <li><strong>Late-Fusion Threat Core:</strong> Weighted vision-audio correlation engine triggering automated forensic capture &amp; AI voice warnings.</li>
-      </ul>
-      <p>
-        <code>Python 3.11</code> <code>FastAPI</code> <code>YOLOv8</code> <code>TensorFlow</code> <code>YAMNet</code> <code>OpenCV</code> <code>Docker</code>
-      </p>
+    <td width="33%" valign="top">
+      <strong>Multi-Modal Sensor Fusion</strong><br />
+      <sub>Correlating visual streams with 521-class YAMNet acoustic inference using weighted late-fusion decision matrices.</sub>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>
-        <a href="https://github.com/Aruvi-code/Quickfix">QuickFix — Full-Stack Home Services Platform</a>
-      </h3>
-      <p>
-        <strong>Multi-role service booking marketplace</strong> built with <code>Flask</code> and <code>MySQL</code>, featuring isolated <strong>User</strong>, <strong>Provider</strong>, and <strong>Admin</strong> dashboards, hashed authentication, job lifecycle state management, in-app notifications, and post-completion ratings.
-      </p>
-      <p>
-        <code>Python</code> <code>Flask</code> <code>MySQL</code> <code>Jinja2</code> <code>Werkzeug</code> <code>HTML5</code> <code>CSS3</code>
-      </p>
+    <td width="33%" valign="top">
+      <strong>Security-First Backends</strong><br />
+      <sub>In-RAM frame disposal, AES-256 authenticated biometric vaults, ACID-safe SQL ledgers, and Dockerized FastAPI services.</sub>
     </td>
   </tr>
 </table>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
+    <img alt="Engineering Pillars Blueprint" src="./assets/architecture-dark.svg" width="100%" />
+  </picture>
+</div>
+
 ---
 
-## Core Tech Stack
+## Flagship Engineering Case Studies
+
+### 1. [iPAY — Contactless Dual-Signal Biometric Payment Engine](https://github.com/Aruvi-code/ipay)
+> *Phone-free, card-free, sub-3-second biometric checkout on standard RGB cameras — zero specialized depth sensors.*
+
+| Dimension | Engineering Implementation |
+| :--- | :--- |
+| **Biometric Pipeline** | Extracts **512-dimensional normalized facial + periocular descriptors** matched via cosine similarity directly in RAM. |
+| **Anti-Spoof Liveness** | Enforces a **multi-frame blink & micro-motion liveness gate** across WebRTC camera bursts to reject printed photos and screen-replay attacks. |
+| **Privacy & Vault** | Zero raw camera frames persisted to disk; templates are encrypted with **AES-256-GCM / authenticated symmetric encryption** before SQLite storage. |
+| **Settlement & QA** | **Intent-locked checkout** requiring explicit merchant-amount confirmation, backed by an **ACID wallet ledger** and automated `Pytest` + `TestClient` suite. |
+| **Stack** | `Python 3.11+` · `FastAPI` · `OpenCV` · `NumPy` · `Cryptography` · `SQLite` · `WebRTC` · `Pytest` |
+
+<br />
+
+### 2. [SurveilX — Multi-Modal Threat Intelligence & Late-Fusion Command Center](https://github.com/Aruvi-code/SurveilX)
+> *360° tactical surveillance platform correlating computer vision and acoustic anomaly detection to eliminate single-sensor false alarms.*
+
+| Dimension | Engineering Implementation |
+| :--- | :--- |
+| **Vision Engine** | **Ultralytics YOLOv8 + OpenCV** handling real-time object tracking, persistent ID loitering detection, and camera-tamper/blackout analytics. |
+| **Audio Engine** | **TensorFlow Hub YAMNet + Librosa** continuously classifying **521+ environmental sound classes** (glass breaking, shouting, screaming). |
+| **Late-Fusion Core** | Weighted **Vision (0.6) + Audio (0.4)** cognitive decision matrix escalating high-confidence multi-modal threats to critical alerts with AI voice warnings. |
+| **Deployment** | Async FastAPI server with `aiofiles` forensic evidence logging, version-locked `Pydantic` models, and containerized **Docker** deployment. |
+| **Stack** | `Python 3.11` · `FastAPI` · `YOLOv8` · `TensorFlow` · `YAMNet` · `Librosa` · `OpenCV` · `Docker` |
+
+<br />
+
+### 3. [QuickFix — Multi-Role Home Services Booking Platform](https://github.com/Aruvi-code/Quickfix)
+> *Production-structured relational web platform connecting customers, verified service providers, and platform administrators.*
+
+| Dimension | Engineering Implementation |
+| :--- | :--- |
+| **Architecture** | Modular **Flask + MySQL** MVC architecture with environment-based configuration, schema migrations (`alter_schema.sql`), and seeded service catalogs. |
+| **Role-Based Portals** | Dedicated **User**, **Provider**, and **Admin** dashboards with `Werkzeug`-hashed authentication, booking lifecycle tracking, notifications, and reviews. |
+| **Stack** | `Python` · `Flask 3.0` · `MySQL` · `Jinja2` · `Werkzeug` · `HTML5` · `CSS3` |
+
+---
+
+## Tech Radar & Engineering Stack
 
 <table>
   <tr>
-    <td width="22%"><strong>AI &amp; Computer Vision</strong></td>
+    <td width="24%"><strong>AI, Vision &amp; Audio</strong></td>
     <td>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/YOLOv8-FF4B11?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8" />
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/YAMNet%20%2F%20Librosa-0EA5E9?style=flat-square" alt="YAMNet and Librosa" />
+      <img src="https://img.shields.io/badge/YAMNet%20%2F%20Librosa-0284C7?style=flat-square" alt="YAMNet and Librosa" />
     </td>
   </tr>
   <tr>
-    <td><strong>Backend &amp; Web</strong></td>
+    <td><strong>Backend &amp; Real-Time Web</strong></td>
     <td>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/Uvicorn-499848?style=flat-square" alt="Uvicorn" />
+      <img src="https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      <img src="https://img.shields.io/badge/Uvicorn-499848?style=flat-square&logo=uvicorn&logoColor=white" alt="Uvicorn" />
       <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
@@ -138,7 +143,7 @@ AI & Data Science Engineer specializing in **real-time Computer Vision**, **mult
 | [**SurveilX**](https://github.com/Aruvi-code/SurveilX) | 🛡️ AI-powered multi-modal security system fusing real-time computer vision (YOLOv8) with acoustic anomaly detection (YAMNet) | `Python` | 0 | `2026-10-31` |
 | [**Quickfix**](https://github.com/Aruvi-code/Quickfix) | Flask + MySQL home services booking platform with user, provider and admin dashboards | `HTML` | 0 | `2026-10-18` |
 
-<sub>Auto-synced with GitHub API on `2026-12-18 05:06 UTC`</sub>
+<sub>Auto-synced with GitHub API on `2026-12-18 05:30 UTC`</sub>
 <!-- REPO-LIST:END -->
 
 ---

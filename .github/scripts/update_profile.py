@@ -134,19 +134,20 @@ def render_telemetry_svg(
         )
 
     metrics = [
-        ("Public Repos", str(public_repos)),
-        ("Total Stars", str(total_stars)),
-        ("Total Forks", str(total_forks)),
-        ("Followers", str(followers)),
+        ("Public Repos", str(public_repos), "#38BDF8"),
+        ("Total Stars", str(total_stars), "#F59E0B"),
+        ("Total Forks", str(total_forks), "#818CF8"),
+        ("Followers", str(followers), "#2DD4BF"),
     ]
     metric_cards = []
-    for idx, (label, val) in enumerate(metrics):
+    for idx, (label, val, dot_color) in enumerate(metrics):
         mx = idx * 130
         metric_cards.append(
             f'<g transform="translate({mx}, 0)">'
-            f'<rect x="0" y="0" width="118" height="74" rx="10" fill="{t["panel"]}" stroke="{t["border"]}" stroke-width="1"/>'
-            f'<text x="14" y="34" fill="{t["title"]}" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-size="24" font-weight="700">{html.escape(val)}</text>'
-            f'<text x="14" y="56" fill="{t["muted"]}" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-size="12" font-weight="500">{html.escape(label)}</text>'
+            f'<rect x="0" y="0" width="118" height="78" rx="10" fill="{t["panel"]}" stroke="{t["border"]}" stroke-width="1"/>'
+            f'<rect x="0" y="0" width="118" height="3" rx="1.5" fill="{dot_color}"/>'
+            f'<text x="14" y="38" fill="{t["title"]}" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-size="25" font-weight="800">{html.escape(val)}</text>'
+            f'<text x="14" y="60" fill="{t["muted"]}" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, sans-serif" font-size="11.5" font-weight="600">{html.escape(label)}</text>'
             f"</g>"
         )
 
