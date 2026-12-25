@@ -102,11 +102,12 @@ I am **Anbaruvi B**, an **AI & Data Science Engineer** at **Arasu Engineering Co
 <!-- REPO-LIST:START -->
 | Repository | Domain & Summary | Stack | Updated |
 | :--- | :--- | :---: | :---: |
+| [**ctxpack-**](https://github.com/Aruvi-code/ctxpack-) | Pack any codebase into token-budgeted, secret-safe LLM context (Markdown/XML/JSON) for ChatGPT, Claude, Gemini & AI agents. | `Python` | `2026-12-25` |
 | [**ipay**](https://github.com/Aruvi-code/ipay) | Contactless dual-signal RGB biometric payment system with multi-frame anti-spoof liveness verification, intent-locked checkout, and AES-256-GCM encrypted embedding storage. | `Python` | `2026-12-18` |
 | [**SurveilX**](https://github.com/Aruvi-code/SurveilX) | 🛡️ AI-powered multi-modal security system fusing real-time computer vision (YOLOv8) with acoustic anomaly detection (YAMNet) | `Python` | `2026-10-31` |
 | [**Quickfix**](https://github.com/Aruvi-code/Quickfix) | Flask + MySQL home services booking platform with user, provider and admin dashboards | `HTML` | `2026-10-18` |
 
-<sub>Auto-synced via GitHub Actions on `2026-12-25 03:45 UTC`</sub>
+<sub>Auto-synced via GitHub Actions on `2026-12-25 18:01 UTC`</sub>
 <!-- REPO-LIST:END -->
 
 ---
